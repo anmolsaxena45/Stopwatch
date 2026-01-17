@@ -1,0 +1,12 @@
+.container{
+  color: white;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+button{
+  width: 25%;
+  height: 40px;
+  border-radius: 10%;
+}
