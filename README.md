@@ -1,16 +1,21 @@
-# React + Vite
+# React Stopwatch
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains a lightweight React application that implements a functional stopwatch using React hooks.  
+The app demonstrates how to manage intervals with `useRef` and state updates with `useState`, providing a clean example of timer control in React.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Start, Stop, and Reset controls for the stopwatch
+- Accurate time tracking with `setInterval` and `clearInterval`
+- React Hooks:
+  - `useState` for managing elapsed time
+  - `useRef` for storing the interval ID safely across renders
+- Prevents multiple overlapping intervals by checking `timeRef.current`
+- Simple, responsive UI styled with `App.css`
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+- [React](https://react.dev/) (functional components + hooks)
+- CSS for styling
