@@ -18,4 +18,4 @@ The app demonstrates how to manage intervals with `useRef` and state updates wit
 
 ## Tech Stack
 - [React](https://react.dev/) (functional components + hooks)
-- CSS for styling
+- CSS for styling the User Interface
